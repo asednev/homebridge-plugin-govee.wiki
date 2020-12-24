@@ -16,7 +16,7 @@ You will need the following
 
 1. Open Controller app
 1. Go to "Automations", tap "+" to create a new automation
-1. Type in the name ("Low humidity") and select "Event-based"
+1. Type in the name (e.g. "Low humidity") and select "Event-based"
 1. Under section `IF One of These Events Occur`
    1. tap "+ Add Start Event"
    1. select Accessory
@@ -31,3 +31,9 @@ You will need the following
    1. select desired comparison operator (e.g. "less than or equal to")
    1. specify a target value (e.g. 45)
    1. tap "Save"
+1. Under section `THEN Execute These Scenes`
+   1. tap "+ Add Scene"
+   1. tap "+" in the toolbar
+   1. give new scene a name (e.g. "Turn On Outlet")
+   1. tap "+" at the bottom, select outlet to control, and desired end state e.g. "on"
+1. Lastly, don't forget to toggle on "Activate Automation".
