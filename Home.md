@@ -1,1 +1,1 @@
-Welcome to the homebridge-plugin-govee wiki!
+* [Homekit Automations based on Temperature and Humidity](https://github.com/asednev/homebridge-plugin-govee/wiki/Homekit-Automations-based-on-Temperature-and-Humidity)
