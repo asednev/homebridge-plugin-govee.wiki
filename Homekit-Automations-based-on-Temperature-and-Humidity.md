@@ -1,5 +1,3 @@
-# Homekit Automations based on Temperature and Humidity
-
 ##  Preface
 
 Out of the box, Home app for iOS 14 and macOS 11 Big Sur does not provide a way to create automations based on values (or ranges) for temperature and humidity. Fortunately, Homekit platform supports such automations. App Store has several 3rd party apps that can help to create and manage such automations.
