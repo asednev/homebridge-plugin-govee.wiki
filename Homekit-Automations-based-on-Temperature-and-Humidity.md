@@ -8,8 +8,11 @@ This article will walk you through the configuration of humidity based automatio
 
 You will need the following
 
-* Accessory that provides temperature or humidity connected to your Homekit
-* Accessory that you want to control connected to your Homekit (e.g. smart outlet)
+* Accessory connected to your Homekit that produces temperature or humidity values
+* Accessory connected to your Homekitthat you want to control (e.g. smart outlet)
 * [Controller for HomeKit](https://apps.apple.com/us/app/controller-for-homekit/id1198176727) app installed on your iPhone
 
+## Controller for HomeKit
+
+1. Open Controller app
 
